@@ -1,0 +1,7 @@
+{
+  "name": "着物コーデ在庫アシスタント (Kimono Coordination Inventory Assistant)",
+  "description": "An AI-powered assistant to manage your kimono inventory. It helps you digitize your collection by analyzing images, and suggests optimal coordinations based on TPO, season, and style preferences.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
